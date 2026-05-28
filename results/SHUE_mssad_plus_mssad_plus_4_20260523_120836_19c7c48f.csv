@@ -1,0 +1,53 @@
+,SHUE_mssad_plus_mssad_plus_4_20260523_120836_19c7c48f
+Hyper-parameter,"dataset:SWaT
+input_c:51
+output_c:51
+dim_model:128
+dim_hidden_fc:256
+head_num:4
+encode_layer_num:1
+dropout:0.1
+window_size:128
+time_step:32
+num_epoch:30
+alpha:1
+tre_lambda:1.0
+sea_lambda:1.0
+shap_lambda:1.0
+seed:9
+ignore_dims:[10, 28]
+select_pos:mid
+beta1:0.9
+beta2:0.999
+lr:0.0001
+weight:0
+drop_last:True
+batch_size:256
+detect_nu:0.001
+threshold_determine:floating
+model_save_dir:./models/SensitiveHUE/model_states/SHUE_mssad_plus_mssad_plus_4_20260523_120836_19c7c48f
+mintrend:1e-07"
+Train Loss,mssad_plus
+Test Loss,mssad_plus
+trend lambda,1.0
+seasonality lambda,1.0
+shape lambda,1.0
+mintrend,1e-07
+seed,4
+Train Time,0:08:58.922663
+UCR Accuracy,0.0
+Affiliation Precision,0.63532
+Affiliation Recall,0.95166
+Affiliation F1,0.76196
+RPA Precision,0.02417
+RPA Recall,0.47059
+RPA F1,0.04598
+PA Precision,0.69763
+PA Recall,0.80917
+PA F1,0.74927
+Point-wise Precision,0.63779
+Point-wise Recall,0.65387
+Point-wise F1,0.64573
+NAB Score (balanced),-0.33539
+NAB Score (high precision),-1.11312
+NAB Score (high recall),-0.06673

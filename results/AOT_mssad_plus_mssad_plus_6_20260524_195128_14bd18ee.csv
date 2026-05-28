@@ -1,0 +1,47 @@
+,AOT_mssad_plus_mssad_plus_6_20260524_195128_14bd18ee
+Hyper-parameter,"dataset:UCR
+input_c:1
+output_c:1
+train_anormly_ratio:0.5
+test_anormly_ratio:0.1
+k:3
+window_size:128
+time_step:32
+num_epoch:20
+tre_lambda:1.0
+sea_lambda:1.0
+shap_lambda:1.0
+beta1:0.9
+beta2:0.999
+lr:0.0001
+weight:0
+drop_last:True
+batch_size:256
+detect_nu:0.001
+threshold_determine:one-anomaly
+model_save_dir:./models/Anomaly_Transformer/model_states/AOT_mssad_plus_mssad_plus_6_20260524_195128_14bd18ee
+mintrend:1e-07"
+Train Loss,mssad_plus
+Test Loss,mssad_plus
+trend lambda,1.0
+seasonality lambda,1.0
+shape lambda,1.0
+mintrend,1e-07
+seed,6
+Train Time,0:48:35.405619
+UCR Accuracy,0.004
+Affiliation Precision,0.54901
+Affiliation Recall,0.07018
+Affiliation F1,0.12445
+RPA Precision,0.14113
+RPA Recall,0.02005
+RPA F1,0.03511
+PA Precision,0.99432
+PA Recall,0.09417
+PA F1,0.17205
+Point-wise Precision,0.14113
+Point-wise Recall,9e-05
+Point-wise F1,0.00018
+NAB Score (balanced),0.01278
+NAB Score (high precision),0.00768
+NAB Score (high recall),0.01521

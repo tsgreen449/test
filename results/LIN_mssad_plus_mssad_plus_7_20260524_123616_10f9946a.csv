@@ -1,0 +1,47 @@
+,LIN_mssad_plus_mssad_plus_7_20260524_123616_10f9946a
+Hyper-parameter,"dataset:UCR
+input_c:1
+bottleneck_ratio:0.1
+bottleneck_k_min:8
+window_size:64
+time_step:16
+num_epoch:30
+tre_lambda:1.0
+sea_lambda:1.0
+shap_lambda:1.0
+ignore_dims:0
+select_pos:tail
+beta1:0.9
+beta2:0.999
+lr:0.001
+weight:0
+drop_last:False
+batch_size:64
+detect_nu:0.001
+threshold_determine:one-anomaly
+model_save_dir:./models/Linear/model_states/LIN_mssad_plus_mssad_plus_7_20260524_123616_10f9946a
+mintrend:1e-07"
+Train Loss,mssad_plus
+Test Loss,mssad_plus
+trend lambda,1.0
+seasonality lambda,1.0
+shape lambda,1.0
+mintrend,1e-07
+seed,7
+Train Time,0:26:05.484252
+UCR Accuracy,0.188
+Affiliation Precision,0.55694
+Affiliation Recall,0.55631
+Affiliation F1,0.55662
+RPA Precision,0.14
+RPA Recall,0.14
+RPA F1,0.14
+PA Precision,0.79659
+PA Recall,0.13056
+PA F1,0.22435
+Point-wise Precision,0.14
+Point-wise Recall,0.00543
+Point-wise F1,0.01045
+NAB Score (balanced),0.1014
+NAB Score (high precision),0.06739
+NAB Score (high recall),0.11426

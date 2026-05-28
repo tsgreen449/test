@@ -1,0 +1,28 @@
+[project]
+name = "mssad-repro-paper"
+version = "0.1.0"
+description = "Isolated env to reproduce MSS-AD paper numbers."
+requires-python = "==3.12.*"
+
+dependencies = [
+    # torch>=2.7 for Blackwell (sm_120) support; paper-era pin was 2.6.0+cu124.
+    "torch>=2.7.0",
+    "salesforce-merlion==2.0.0",
+    "scikit-learn==1.5.2",
+    "numpy==1.26.4",
+    "scipy==1.13.1",
+    "pandas==2.2.3",
+    "joblib==1.4.2",
+    "matplotlib",
+    "tqdm",
+    # Transitive deps not auto-resolved (ts_datasets is vendored without
+    # its own pyproject).
+    "requests",
+    "openpyxl",
+    "tables",
+    "gdown",
+    "psutil",
+]
+
+[tool.uv]
+extra-index-url = ["https://download.pytorch.org/whl/cu128"]

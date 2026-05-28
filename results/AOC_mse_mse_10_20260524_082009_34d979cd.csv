@@ -1,0 +1,57 @@
+,AOC_mse_mse_10_20260524_082009_34d979cd
+Hyper-parameter,"dataset:WADI
+input_channels:127
+hidden_size:64
+num_layers:3
+project_channels:32
+tre_lambda:1.0
+sea_lambda:1.0
+shap_lambda:1.0
+dropout:0.45
+window_size:128
+time_step:32
+num_epoch:100
+freeze_length_epoch:10
+change_center_epoch:10
+center_eps:1
+omega1:1
+omega2:0.1
+beta1:0.9
+beta2:0.99
+lr:0.0003
+weight:0.005
+drop_last:False
+batch_size:512
+nu:0.01
+detect_nu:0.0005
+threshold_determine:floating
+objective:one-class
+augmentation:<conf.aoc.WADI_Configs.augmentations object at 0x7ff31c7b63c0>
+model_save_dir:./models/AOC/model_states/AOC_mse_mse_10_20260524_082009_34d979cd
+mintrend:1e-07
+scale_ratio:0.8
+jitter_ratio:0.2"
+Train Loss,mse
+Test Loss,mse
+trend lambda,1.0
+seasonality lambda,1.0
+shape lambda,1.0
+mintrend,1e-07
+seed,10
+Train Time,1:37:54.964660
+UCR Accuracy,0.0
+Affiliation Precision,0.54698
+Affiliation Recall,1.0
+Affiliation F1,0.70716
+RPA Precision,0.00339
+RPA Recall,0.57143
+RPA F1,0.00674
+PA Precision,0.05966
+PA Recall,1.0
+PA F1,0.11261
+Point-wise Precision,0.05966
+Point-wise Recall,1.0
+Point-wise F1,0.11261
+NAB Score (balanced),-6.19081
+NAB Score (high precision),-12.95305
+NAB Score (high recall),-3.93673

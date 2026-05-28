@@ -1,0 +1,47 @@
+,LIN_mse_mse_7_20260524_064708_14611628
+Hyper-parameter,"dataset:WADI
+input_c:127
+bottleneck_ratio:0.1
+bottleneck_k_min:8
+window_size:128
+time_step:32
+num_epoch:30
+tre_lambda:1.0
+sea_lambda:1.0
+shap_lambda:1.0
+ignore_dims:0
+select_pos:mid
+beta1:0.9
+beta2:0.999
+lr:0.001
+weight:0
+drop_last:True
+batch_size:64
+detect_nu:0.001
+threshold_determine:floating
+model_save_dir:./models/Linear/model_states/LIN_mse_mse_7_20260524_064708_14611628
+mintrend:1e-07"
+Train Loss,mse
+Test Loss,mse
+trend lambda,1.0
+seasonality lambda,1.0
+shape lambda,1.0
+mintrend,1e-07
+seed,7
+Train Time,0:31:48.241789
+UCR Accuracy,0.0
+Affiliation Precision,0.54698
+Affiliation Recall,1.0
+Affiliation F1,0.70716
+RPA Precision,0.07576
+RPA Recall,0.35714
+RPA F1,0.125
+PA Precision,0.61635
+PA Recall,0.30435
+PA F1,0.40748
+Point-wise Precision,0.05966
+Point-wise Recall,1.0
+Point-wise F1,0.11261
+NAB Score (balanced),0.11273
+NAB Score (high precision),-0.06933
+NAB Score (high recall),0.1942

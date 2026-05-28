@@ -1,0 +1,47 @@
+,LIN_mse_mse_7_20260524_215923_a62b49fc
+Hyper-parameter,"dataset:SMD
+input_c:38
+bottleneck_ratio:0.1
+bottleneck_k_min:8
+window_size:128
+time_step:32
+num_epoch:30
+tre_lambda:1.0
+sea_lambda:1.0
+shap_lambda:1.0
+ignore_dims:0
+select_pos:mid
+beta1:0.9
+beta2:0.999
+lr:0.001
+weight:0
+drop_last:True
+batch_size:256
+detect_nu:0.001
+threshold_determine:floating
+model_save_dir:./models/Linear/model_states/LIN_mse_mse_7_20260524_215923_a62b49fc
+mintrend:1e-07"
+Train Loss,mse
+Test Loss,mse
+trend lambda,1.0
+seasonality lambda,1.0
+shape lambda,1.0
+mintrend,1e-07
+seed,7
+Train Time,0:01:31.837967
+UCR Accuracy,0.0
+Affiliation Precision,0.62586
+Affiliation Recall,0.95261
+Affiliation F1,0.75542
+RPA Precision,0.16729
+RPA Recall,0.27469
+RPA F1,0.20794
+PA Precision,0.66043
+PA Recall,0.71614
+PA F1,0.68716
+Point-wise Precision,0.2514
+Point-wise Recall,0.50933
+Point-wise F1,0.33664
+NAB Score (balanced),0.21445
+NAB Score (high precision),0.16305
+NAB Score (high recall),0.23453

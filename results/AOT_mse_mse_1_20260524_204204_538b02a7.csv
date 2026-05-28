@@ -1,0 +1,47 @@
+,AOT_mse_mse_1_20260524_204204_538b02a7
+Hyper-parameter,"dataset:MSL
+input_c:55
+output_c:55
+train_anormly_ratio:0.5
+test_anormly_ratio:0.1
+k:3
+window_size:100
+time_step:100
+num_epoch:3
+tre_lambda:1.0
+sea_lambda:1.0
+shap_lambda:1.0
+beta1:0.9
+beta2:0.999
+lr:0.0001
+weight:0
+drop_last:True
+batch_size:256
+detect_nu:0.001
+threshold_determine:floating
+model_save_dir:./models/Anomaly_Transformer/model_states/AOT_mse_mse_1_20260524_204204_538b02a7
+mintrend:1e-07"
+Train Loss,mse
+Test Loss,mse
+trend lambda,1.0
+seasonality lambda,1.0
+shape lambda,1.0
+mintrend,1e-07
+seed,1
+Train Time,0:00:20.991911
+UCR Accuracy,0.0
+Affiliation Precision,0.54457
+Affiliation Recall,0.95117
+Affiliation F1,0.69261
+RPA Precision,0.15517
+RPA Recall,0.25
+RPA F1,0.19149
+PA Precision,0.92809
+PA Recall,0.96716
+PA F1,0.94722
+Point-wise Precision,0.10537
+Point-wise Recall,1.0
+Point-wise F1,0.19066
+NAB Score (balanced),0.16309
+NAB Score (high precision),0.10912
+NAB Score (high recall),0.19206

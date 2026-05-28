@@ -1,0 +1,57 @@
+,AOC_mse_mse_3_20260524_195056_254c7b72
+Hyper-parameter,"dataset:MSL
+input_channels:55
+hidden_size:128
+num_layers:3
+project_channels:128
+tre_lambda:1.0
+sea_lambda:1.0
+shap_lambda:1.0
+dropout:0.45
+window_size:128
+time_step:32
+num_epoch:50
+freeze_length_epoch:10
+change_center_epoch:10
+center_eps:1
+omega1:1
+omega2:0.4
+beta1:0.9
+beta2:0.99
+lr:0.0001
+weight:0.005
+drop_last:False
+batch_size:512
+nu:0.01
+detect_nu:0.0005
+threshold_determine:floating
+objective:one-class
+augmentation:<conf.aoc.MSL_Configs.augmentations object at 0x7f7c2cc21a90>
+model_save_dir:./models/AOC/model_states/AOC_mse_mse_3_20260524_195056_254c7b72
+mintrend:1e-07
+scale_ratio:0.8
+jitter_ratio:0.2"
+Train Loss,mse
+Test Loss,mse
+trend lambda,1.0
+seasonality lambda,1.0
+shape lambda,1.0
+mintrend,1e-07
+seed,3
+Train Time,0:01:31.905333
+UCR Accuracy,0.0
+Affiliation Precision,0.54081
+Affiliation Recall,0.99013
+Affiliation F1,0.69953
+RPA Precision,0.4
+RPA Recall,0.05556
+RPA F1,0.09756
+PA Precision,0.28044
+PA Recall,0.73477
+PA F1,0.40594
+Point-wise Precision,0.12125
+Point-wise Recall,1.0
+Point-wise F1,0.21628
+NAB Score (balanced),0.05527
+NAB Score (high precision),0.05498
+NAB Score (high recall),0.05536

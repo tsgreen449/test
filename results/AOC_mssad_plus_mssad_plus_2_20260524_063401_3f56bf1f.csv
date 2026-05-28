@@ -1,0 +1,57 @@
+,AOC_mssad_plus_mssad_plus_2_20260524_063401_3f56bf1f
+Hyper-parameter,"dataset:UCR
+input_channels:1
+hidden_size:64
+num_layers:3
+project_channels:256
+tre_lambda:1.0
+sea_lambda:1.0
+shap_lambda:0.0
+dropout:0.45
+window_size:64
+time_step:16
+num_epoch:20
+freeze_length_epoch:5
+change_center_epoch:5
+center_eps:1
+omega1:1
+omega2:0.1
+beta1:0.9
+beta2:0.99
+lr:0.0003
+weight:0.0005
+drop_last:False
+batch_size:512
+nu:0.01
+detect_nu:0.0005
+threshold_determine:one-anomaly
+objective:one-class
+augmentation:<conf.aoc.UCR_Configs.augmentations object at 0x7f03bb740e00>
+model_save_dir:./models/AOC/model_states/AOC_mssad_plus_mssad_plus_2_20260524_063401_3f56bf1f
+mintrend:1e-07
+scale_ratio:0.8
+jitter_ratio:0.2"
+Train Loss,mssad_plus
+Test Loss,mssad_plus
+trend lambda,1.0
+seasonality lambda,1.0
+shape lambda,0.0
+mintrend,1e-07
+seed,2
+Train Time,3:57:01.442765
+UCR Accuracy,0.172
+Affiliation Precision,0.59433
+Affiliation Recall,0.59407
+Affiliation F1,0.5942
+RPA Precision,0.136
+RPA Recall,0.136
+RPA F1,0.136
+PA Precision,0.7931
+PA Recall,0.12839
+PA F1,0.22101
+Point-wise Precision,0.136
+Point-wise Recall,0.00527
+Point-wise F1,0.01015
+NAB Score (balanced),0.09254
+NAB Score (high precision),0.05818
+NAB Score (high recall),0.10702
